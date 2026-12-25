@@ -131,6 +131,12 @@ async function refundPaidU2A(paymentId, uid) {
   return out
 }
 
+// Domain-ownership proof for Pi: serves the validation key from an env var
+// so the secret is never committed to the repository.
+app.get('/validation-key.txt', (_req, res) => {
+  res.type('text/plain').send(process.env.PI_VALIDATION_KEY || '')
+})
+
 app.get('/api/health', (_req, res) => res.json({ ok: true }))
 
 app.get('/privacy', (_req, res) => {
