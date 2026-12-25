@@ -1,0 +1,10 @@
+{
+  "mcp": {
+    "servers": {
+      "pi-developers": {
+        "type": "remote",
+        "url": "https://developers.minepi.com/mcp"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+npm-debug.log*
+
+# Runtime data: local user data, uploads, payment records
+data/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db

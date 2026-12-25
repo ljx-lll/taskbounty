@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: taskbounty
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: PI_NETWORK
+        value: testnet
+      - key: PI_NETWORK_API_KEY
+        sync: false
+      - key: PI_WALLET_SEED
+        sync: false
