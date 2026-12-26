@@ -50,7 +50,7 @@ app.use((_req, res, next) => {
   res.removeHeader('X-Frame-Options')
   res.setHeader(
     'Content-Security-Policy',
-    "default-src 'self'; frame-ancestors 'self' https://*.pinet.com https://*.minepi.com; connect-src 'self' https://socialchain.app https://api.minepi.com; img-src 'self' data: https: http://localhost:3001; media-src 'self' data: https: http://localhost:3001",
+    "default-src 'self'; script-src 'self' 'unsafe-inline' https://sdk.minepi.com; style-src 'self' 'unsafe-inline'; connect-src 'self' https://socialchain.app https://api.minepi.com; img-src 'self' data: https: http://localhost:3001; media-src 'self' data: https: http://localhost:3001; frame-ancestors 'self' https://*.pinet.com https://*.minepi.com",
   )
   next()
 })
